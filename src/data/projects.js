@@ -19,8 +19,8 @@ export default [
   {
     img: "/assets/project-2.webp",
     tags: ["React JS", "Tailwind CSS", "Swiper JS", "Supabase", "API"],
-    live: "https://educationplatform-39f.pages.dev/",
-    github: "https://github.com/mohamedsamy2026/EducationPlatForm",
+    live: "https://master-mohamed.vercel.app/",
+    github: "https://github.com/mohamedsamy2026/master-mohamed",
 
     en: [
       "History Learning Platform",
